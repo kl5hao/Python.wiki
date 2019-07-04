@@ -1,0 +1,2 @@
+常用Excel，偶尔用用VBA/Power BI，就将一些常用的方法记录在此吧。
+后续深入Power BI、贝克曼自动化设备、Python
